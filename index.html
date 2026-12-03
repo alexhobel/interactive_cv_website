@@ -9,10 +9,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Syne:wght@500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@200;300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%2306080d'/><circle cx='16' cy='16' r='4' fill='%235eead4'/></svg>" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23141414'/><circle cx='16' cy='16' r='4' fill='%23cbb896'/></svg>" />
     <script>
       try {
         var storedTheme = localStorage.getItem('cv-theme');
@@ -28,6 +28,7 @@
     <div class="grain" aria-hidden="true"></div>
 
     <div class="scroll-assistant" id="scroll-assistant" aria-hidden="true">
+      <div class="scroll-assistant__stack" id="scroll-assistant-stack"></div>
       <div class="scroll-assistant__track">
         <div class="scroll-assistant__progress"></div>
       </div>
@@ -41,22 +42,39 @@
     <main id="main">
       <!-- Hero -->
       <section class="section hero" id="hero" data-section="hero">
-        <div class="container">
+        <div class="container hero__layout">
           <div class="hero__content">
             <p class="eyebrow hero__eyebrow reveal-hero" style="--reveal-i: 0">
               <span class="status-dot" aria-hidden="true"></span>
-              <span data-i18n="ui.available">Verfügbar für Projekte</span>
+              <span data-i18n="ui.available">Stuttgart / Remote</span>
               <span class="hero__location" data-i18n="ui.location">Stuttgart, DE</span>
             </p>
-            <h1 class="hero__name reveal-hero" style="--reveal-i: 1">Alexander<br />Hobelsberger</h1>
+            <h1 class="hero__name reveal-hero" style="--reveal-i: 1"><span class="hero__first">Alexander</span><br /><span class="hero__last">Hobelsberger</span></h1>
             <p class="hero__role reveal-hero" style="--reveal-i: 2" data-i18n="hero.role">Softwareentwickler</p>
             <p class="hero__tagline reveal-hero" style="--reveal-i: 3" data-i18n="hero.tagline">Webdevelopment · digitale Produkte</p>
             <p class="hero__summary reveal-hero" style="--reveal-i: 4" data-i18n="hero.summary"></p>
-            <div class="hero__actions reveal-hero" style="--reveal-i: 5">
+            <dl class="hero__figures reveal-hero" style="--reveal-i: 5">
+              <div class="hero__figure">
+                <dt class="hero__figure-value">120+</dt>
+                <dd class="hero__figure-label" data-i18n="hero.fig1">Websites mit meiner CMP im Live-Betrieb</dd>
+              </div>
+              <div class="hero__figure">
+                <dt class="hero__figure-value">20+</dt>
+                <dd class="hero__figure-label" data-i18n="hero.fig2">Tracking-Projekte für Webshops</dd>
+              </div>
+              <div class="hero__figure">
+                <dt class="hero__figure-value" data-i18n="hero.fig3Value">5+ J.</dt>
+                <dd class="hero__figure-label" data-i18n="hero.fig3">Berufserfahrung in Web &amp; Entwicklung</dd>
+              </div>
+            </dl>
+            <div class="hero__actions reveal-hero" style="--reveal-i: 6">
               <a class="btn btn--primary" href="#contact" data-i18n="ui.getInTouch">Kontakt aufnehmen</a>
               <a class="btn btn--secondary" href="./CV_Hobelsberger.pdf" download data-i18n="ui.downloadCv">PDF Lebenslauf</a>
             </div>
           </div>
+          <figure class="hero__photo reveal-hero" style="--reveal-i: 2">
+            <img src="./portrait.jpg" width="720" height="960" alt="Porträt von Alexander Hobelsberger" />
+          </figure>
         </div>
         <div class="hero__scroll-cue" aria-hidden="true">
           <span class="hero__scroll-line"></span>

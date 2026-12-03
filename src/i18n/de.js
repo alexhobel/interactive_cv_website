@@ -29,10 +29,11 @@ export default {
     viewGithub: "GitHub",
     getInTouch: "Kontakt aufnehmen",
     scrollHint: "Weiter",
+    scrollStart: "Start",
     language: "Sprache",
     retroLink: "Retro Experience",
     retroHint: "Für Neugierige: ein Blick in die Vergangenheit",
-    available: "Verfügbar für Projekte",
+    available: "Stuttgart / Remote",
     location: "Stuttgart, DE",
     backToTop: "Nach oben",
     expand: "Details anzeigen",
@@ -45,7 +46,11 @@ export default {
   },
 
   hero: {
-    role: "Softwareentwickler",
+    role: "Webentwickler · Fullstack & Tracking",
+    fig1: "Websites mit meiner CMP im Live-Betrieb",
+    fig2: "Tracking-Projekte für Webshops",
+    fig3Value: "5+ J.",
+    fig3: "Berufserfahrung in Web & Entwicklung",
     tagline: "Webdevelopment · digitale Produkte",
     summary:
       "Softwareentwickler mit Schwerpunkt auf Webentwicklung und durchdachter digitaler Produktumsetzung. Im Fokus steht für mich nicht nur die technische Implementierung, sondern zuerst das Verständnis für Anforderungen, Zielsetzung und Nutzungskontext. Auf dieser Basis entwickle ich – je nach Projekt mit Prototyping, Testing und passenden Prozessen – Lösungen, die klar strukturiert, wartbar und fachlich sinnvoll sind.",

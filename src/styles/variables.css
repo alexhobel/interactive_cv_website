@@ -1,20 +1,24 @@
 :root {
   color-scheme: dark;
 
-  --color-bg: #06080d;
-  --color-bg-elevated: #0c1018;
-  --color-bg-card: #0f141e;
-  --color-bg-hover: #141b28;
-  --color-border: rgba(255, 255, 255, 0.08);
-  --color-border-strong: rgba(255, 255, 255, 0.14);
-  --color-text: #eef1f6;
-  --color-text-muted: #8a95a8;
-  --color-text-subtle: #5c677a;
-  --color-accent: #5eead4;
-  --color-accent-dim: rgba(94, 234, 212, 0.12);
-  --color-accent-glow: rgba(94, 234, 212, 0.35);
+  --color-bg: #111110;
+  --color-bg-elevated: #171615;
+  --color-bg-card: #191816;
+  --color-bg-hover: #211f1c;
+  --color-border: rgba(236, 231, 222, 0.08);
+  --color-border-strong: rgba(236, 231, 222, 0.16);
+  --color-text: #ece7de;
+  --color-text-muted: #a39a8b;
+  --color-text-subtle: #7a7266;
+  --color-accent: #cbb896;
+  --color-accent-dim: rgba(203, 184, 150, 0.12);
+  --color-accent-line: rgba(203, 184, 150, 0.3);
+  --color-band: #1b1a17;
+  --color-btn-bg: #cbb896;
+  --color-btn-text: #141414;
+  --color-accent-glow: rgba(203, 184, 150, 0.28);
 
-  --dock-bg: rgba(12, 16, 24, 0.72);
+  --dock-bg: rgba(23, 22, 21, 0.76);
   --dock-border: rgba(255, 255, 255, 0.1);
   --dock-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35), 0 12px 40px rgba(0, 0, 0, 0.45), 0 2px 8px rgba(0, 0, 0, 0.3);
   --dock-inset-line: rgba(255, 255, 255, 0.06);
@@ -24,10 +28,11 @@
   --dock-control-hover-bg: rgba(255, 255, 255, 0.06);
   --dock-control-hover-border: rgba(255, 255, 255, 0.16);
   --dock-divider: rgba(255, 255, 255, 0.14);
-  --dock-cv-border: rgba(94, 234, 212, 0.35);
+  --dock-cv-border: rgba(203, 184, 150, 0.35);
 
-  --font-display: 'Syne', system-ui, sans-serif;
-  --font-body: 'Instrument Sans', system-ui, sans-serif;
+  --font-display: 'Avenir Next', 'Avenir', 'Figtree', system-ui, sans-serif;
+  --font-body: 'Avenir Next', 'Avenir', 'Figtree', system-ui, sans-serif;
+  --font-mono: 'Menlo', 'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace;
 
   --space-xs: 0.5rem;
   --space-sm: 0.75rem;
@@ -38,9 +43,9 @@
   --space-3xl: 4.5rem;
   --space-4xl: 7rem;
 
-  --radius-sm: 6px;
-  --radius-md: 12px;
-  --radius-lg: 20px;
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
   --radius-full: 999px;
 
   --container: min(1120px, calc(100% - 2.5rem));
@@ -51,18 +56,22 @@
 html[data-theme='light'] {
   color-scheme: light;
 
-  --color-bg: #f3f5f8;
+  --color-bg: #faf8f4;
   --color-bg-elevated: #ffffff;
   --color-bg-card: #ffffff;
-  --color-bg-hover: #e8ecf2;
-  --color-border: rgba(15, 23, 42, 0.08);
-  --color-border-strong: rgba(15, 23, 42, 0.16);
-  --color-text: #0f172a;
-  --color-text-muted: #5a6578;
-  --color-text-subtle: #7b8699;
-  --color-accent: #0f766e;
-  --color-accent-dim: rgba(15, 118, 110, 0.12);
-  --color-accent-glow: rgba(15, 118, 110, 0.28);
+  --color-bg-hover: #f3eee5;
+  --color-border: rgba(20, 20, 20, 0.09);
+  --color-border-strong: rgba(20, 20, 20, 0.18);
+  --color-text: #141414;
+  --color-text-muted: #5b554c;
+  --color-text-subtle: #857c6f;
+  --color-accent: #9c8158;
+  --color-accent-dim: rgba(156, 129, 88, 0.12);
+  --color-accent-line: rgba(156, 129, 88, 0.32);
+  --color-band: #efe8dc;
+  --color-btn-bg: #141414;
+  --color-btn-text: #faf8f4;
+  --color-accent-glow: rgba(156, 129, 88, 0.22);
 
   --dock-bg: rgba(255, 255, 255, 0.86);
   --dock-border: rgba(15, 23, 42, 0.1);
@@ -74,7 +83,7 @@ html[data-theme='light'] {
   --dock-control-hover-bg: rgba(15, 23, 42, 0.06);
   --dock-control-hover-border: rgba(15, 23, 42, 0.16);
   --dock-divider: rgba(15, 23, 42, 0.12);
-  --dock-cv-border: rgba(15, 118, 110, 0.35);
+  --dock-cv-border: rgba(156, 129, 88, 0.35);
 }
 
 @media (prefers-reduced-motion: reduce) {

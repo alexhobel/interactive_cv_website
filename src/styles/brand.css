@@ -1,0 +1,267 @@
+/* ==========================================================================
+   Brand layer – matches the application documents (CV & cover letter)
+   Black · beige · white, Avenir Next + Menlo accents
+   ========================================================================== */
+
+/* --- Mono accents ------------------------------------------------------- */
+.eyebrow,
+.section-label,
+.exp-item__period,
+.edu-item__period,
+.exp-item__tag,
+.skill-group__name,
+.process-step__number,
+.creative-card__index,
+.expand-label,
+.btn,
+.scroll-assistant__hint,
+.site-footer__copy {
+  font-family: var(--font-mono);
+}
+
+.eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  box-shadow: none;
+}
+
+.hero__location {
+  display: none;
+}
+
+/* Section labels: "// BERUFSERFAHRUNG" (underline animation stays from scroll-effects) */
+.section-label {
+  font-size: 0.71875rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  color: var(--color-text);
+}
+
+.section-label::before {
+  content: '//';
+  margin-right: 0.85em;
+  color: var(--color-accent);
+  letter-spacing: 0.05em;
+}
+
+.section-title {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* --- Hero ---------------------------------------------------------------- */
+.hero__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 340px);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+}
+
+.hero__name {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1;
+}
+
+.hero__first {
+  font-weight: 200;
+  letter-spacing: -0.02em;
+}
+
+.hero__role {
+  font-family: var(--font-mono);
+  font-size: clamp(0.875rem, 1.6vw, 1.0625rem);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  color: var(--color-accent);
+}
+
+.hero__role::before {
+  content: '> ';
+  opacity: 0.6;
+}
+
+.hero__role::after {
+  content: '_';
+  display: inline-block;
+  opacity: 0.6;
+  animation: cursor-blink 1.1s steps(1) infinite;
+}
+
+@keyframes cursor-blink {
+  50% { opacity: 0; }
+}
+
+.hero__tagline {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+.hero__photo {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 3 / 4;
+  background: var(--color-bg-elevated);
+}
+
+.hero__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.92);
+}
+
+/* beige rule under the photo – as on the CV */
+.hero__photo::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 4px;
+  background: var(--color-accent);
+}
+
+.hero__photo::before {
+  content: '';
+  position: absolute;
+  inset: 14px -14px -18px 14px;
+  border: 1px solid var(--color-accent-line);
+  z-index: -1;
+}
+
+/* Key figures band */
+.hero__figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0 0 var(--space-xl);
+  padding: var(--space-lg) var(--space-lg);
+  background: var(--color-band);
+  max-width: 620px;
+}
+
+.hero__figure {
+  padding-inline: var(--space-md);
+  border-left: 1px solid var(--color-accent-line);
+}
+
+.hero__figure:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.hero__figure-value {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--color-text);
+  margin-bottom: 0.35rem;
+}
+
+.hero__figure-label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+/* --- Buttons ------------------------------------------------------------- */
+.btn {
+  border-radius: 2px;
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.btn--primary {
+  background: var(--color-btn-bg);
+  color: var(--color-btn-text);
+}
+
+.btn--primary:hover {
+  box-shadow: 0 8px 28px var(--color-accent-dim);
+}
+
+/* --- Timeline / cards ---------------------------------------------------- */
+.exp-item__period,
+.edu-item__period {
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.exp-item__location {
+  color: var(--color-accent);
+}
+
+.exp-item__company,
+.edu-item__institution,
+.creative-card__title,
+.process-step__title {
+  font-weight: 600;
+}
+
+.exp-item__tag {
+  border-radius: 2px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+}
+
+.skill-group__name {
+  font-size: 0.71875rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  color: var(--color-text-muted);
+}
+
+.process-step__number,
+.creative-card__index {
+  font-weight: 400;
+  letter-spacing: 0.1em;
+}
+
+/* --- Responsive ---------------------------------------------------------- */
+@media (max-width: 900px) {
+  .hero__layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .hero__photo {
+    order: -1;
+    width: 132px;
+  }
+
+  .hero__photo::before {
+    inset: 8px -8px -12px 8px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero__figures {
+    padding: var(--space-md);
+  }
+
+  .hero__figure {
+    padding-inline: var(--space-sm);
+  }
+
+  .hero__figure-label {
+    font-size: 0.625rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__role::after {
+    animation: none;
+  }
+}

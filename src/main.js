@@ -10,6 +10,7 @@ let content = getLocale(defaultLocale);
 let currentTheme = 'dark';
 let openExperienceId = null;
 let openProcessId = null;
+let refreshScrollContext = () => {};
 
 const chevronIcon =
   '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 5.5L7 9.5L11 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>';
@@ -38,6 +39,7 @@ function setLocale(code) {
   renderDynamicContent();
   refreshScrollEffects();
   updateMeta();
+  refreshScrollContext();
 }
 
 function t(path) {
@@ -556,10 +558,15 @@ function initScrollAssistant() {
   const assistant = document.getElementById('scroll-assistant');
   const progress = assistant.querySelector('.scroll-assistant__progress');
   const dot = assistant.querySelector('.scroll-assistant__dot');
+  const stack = document.getElementById('scroll-assistant-stack');
   const sectionEls = SECTIONS.map((id) => document.getElementById(id)).filter(Boolean);
 
   let currentSectionIndex = 0;
   let idleTimer;
+  let scrollingTimer;
+  let contextTimer;
+  let ready = false;
+  let stackItems = [];
 
   function getScrollProgress() {
     const scrollTop = window.scrollY;
@@ -576,6 +583,63 @@ function initScrollAssistant() {
     return active;
   }
 
+  function getSectionProgress() {
+    const y = window.scrollY + window.innerHeight * 0.35;
+    let index = 0;
+    sectionEls.forEach((el, i) => {
+      if (el.offsetTop <= y) index = i;
+    });
+    if (index >= sectionEls.length - 1) return sectionEls.length - 1;
+    const currentTop = sectionEls[index].offsetTop;
+    const nextTop = sectionEls[index + 1].offsetTop;
+    const t = (y - currentTop) / Math.max(nextTop - currentTop, 1);
+    return index + Math.min(Math.max(t, 0), 1);
+  }
+
+  function getSectionLabel(id) {
+    if (id === 'hero') return content.ui.scrollStart || 'Start';
+    return content.nav?.[id] || id;
+  }
+
+  function renderStack() {
+    if (!stack) return;
+    stack.innerHTML = SECTIONS.map(
+      (id, i) =>
+        `<span class="scroll-assistant__stack-item" data-index="${i}">${getSectionLabel(id)}</span>`
+    ).join('');
+    stackItems = [...stack.querySelectorAll('.scroll-assistant__stack-item')];
+    updateStack();
+  }
+
+  function updateStack() {
+    if (!stackItems.length) return;
+    const progressIndex = getSectionProgress();
+    const itemStride = 20;
+
+    stackItems.forEach((el, i) => {
+      const distance = i - progressIndex;
+      const abs = Math.abs(distance);
+      const visible = abs < 2.35;
+      const opacity = visible ? Math.max(0, 1 - abs * 0.42) : 0;
+      const scale = Math.max(0.78, 1 - abs * 0.1);
+      const gray = Math.min(1, abs * 0.55);
+      const y = distance * itemStride;
+
+      el.style.opacity = String(opacity);
+      el.style.transform = `translate3d(0, calc(-50% + ${y}px), 0) scale(${scale})`;
+      el.style.filter = `grayscale(${gray})`;
+      el.classList.toggle('is-current', abs < 0.4);
+
+      if (abs < 0.4) {
+        el.style.color = '';
+      } else if (abs < 1.15) {
+        el.style.color = 'var(--stack-soft)';
+      } else {
+        el.style.color = 'var(--stack-muted)';
+      }
+    });
+  }
+
   function markIdle() {
     clearTimeout(idleTimer);
     assistant.classList.remove('is-idle');
@@ -586,8 +650,23 @@ function initScrollAssistant() {
     }, 4000);
   }
 
+  function markScrolling() {
+    assistant.classList.add('is-scrolling');
+    assistant.classList.add('is-context-visible');
+    assistant.classList.remove('is-idle');
+    clearTimeout(scrollingTimer);
+    clearTimeout(contextTimer);
+    scrollingTimer = setTimeout(() => {
+      assistant.classList.remove('is-scrolling');
+    }, 180);
+    contextTimer = setTimeout(() => {
+      assistant.classList.remove('is-context-visible');
+    }, 1200);
+  }
+
   function onScroll() {
     progress.style.height = `${getScrollProgress() * 100}%`;
+    if (ready) markScrolling();
 
     const newIndex = getActiveSectionIndex();
     if (newIndex !== currentSectionIndex) {
@@ -595,6 +674,7 @@ function initScrollAssistant() {
       assistant.classList.add('is-section-change');
       setTimeout(() => assistant.classList.remove('is-section-change'), 600);
     }
+    updateStack();
     markIdle();
   }
 
@@ -604,7 +684,12 @@ function initScrollAssistant() {
   });
 
   window.addEventListener('scroll', onScroll, { passive: true });
+  refreshScrollContext = () => {
+    renderStack();
+  };
+  renderStack();
   onScroll();
+  ready = true;
   markIdle();
 }
 

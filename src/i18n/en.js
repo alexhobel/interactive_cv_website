@@ -29,10 +29,11 @@ export default {
     viewGithub: 'GitHub',
     getInTouch: 'Get in touch',
     scrollHint: 'Continue',
+    scrollStart: 'Start',
     language: 'Language',
     retroLink: 'Retro Experience',
     retroHint: 'For the curious: a glimpse into the past',
-    available: 'Open to opportunities',
+    available: 'Stuttgart / Remote',
     location: 'Stuttgart, DE',
     backToTop: 'Back to top',
     expand: 'Show details',
@@ -45,7 +46,11 @@ export default {
   },
 
   hero: {
-    role: 'Software Developer',
+    role: 'Web Developer · Fullstack & Tracking',
+    fig1: 'Websites running my CMP in production',
+    fig2: 'Tracking projects for online shops',
+    fig3Value: '5+ yrs',
+    fig3: 'Experience in web & development',
     tagline: 'Web development · digital products',
     summary:
       'Software developer focused on web development and thoughtful digital product delivery. For me, the priority is not just technical implementation, but first understanding requirements, goals, and the context of use. On that basis, I develop solutions — using prototyping, testing, and appropriate processes depending on the project — that are clearly structured, maintainable, and make sense from a domain perspective.',
