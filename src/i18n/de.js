@@ -279,7 +279,7 @@ export default {
       "Offen für eine Festanstellung – remote oder in Stuttgart.",
     email: "hobelsbergeralex@gmail.com",
     phone: "+49 159 01996831",
-    linkedin: "linkedin.com/in/alexander-hobelsberger-16b275193",
+    linkedin: "linkedin.com/in/alexander-hobelsberger",
     address: "Seyfferstr. 80, 70197 Stuttgart",
   },
 
