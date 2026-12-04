@@ -47,7 +47,7 @@ export default {
 
   hero: {
     role: 'Web Developer · Full-Stack Software Developer',
-    tagline: 'Web development · digital products',
+    tagline: 'JavaScript · TypeScript · React · Node.js',
     summary:
       'Software developer focused on web development and thoughtful digital product delivery. For me, the priority is not just technical implementation, but first understanding requirements, goals, and the context of use. On that basis, I develop solutions — using prototyping, testing, and appropriate processes depending on the project — that are clearly structured, maintainable, and make sense from a domain perspective.',
   },
@@ -268,7 +268,7 @@ export default {
   contact: {
     label: 'Contact',
     title: 'Let\'s talk',
-    subtitle: 'Open to full-time roles, freelance projects, and technical conversations.',
+    subtitle: 'Open to a full-time role – remote or in Stuttgart.',
     email: 'hobelsbergeralex@gmail.com',
     phone: '+49 159 01996831',
     linkedin: 'linkedin.com/in/alexander-hobelsberger-16b275193',

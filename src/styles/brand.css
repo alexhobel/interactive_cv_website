@@ -216,3 +216,71 @@
     animation: none;
   }
 }
+
+/* ==========================================================================
+   Polish pass – consistent grid, chips and alignment
+   ========================================================================== */
+
+/* Hero: photo sits on the same baseline as the buttons */
+.hero__layout { align-items: end; }
+.hero__photo { margin-bottom: 0; }
+.hero__name { margin: var(--space-lg) 0 var(--space-lg); line-height: 1; }
+.hero__role { margin-bottom: var(--space-sm); }
+.hero__tagline { margin-bottom: var(--space-xl); }
+
+/* One chip style everywhere: square, mono, quiet */
+.exp-item__tag,
+.edu-item__areas li,
+.creative-tools__tag,
+.skill-group__item {
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+}
+
+.skill-group__list { gap: 6px; }
+
+.skill-group__item {
+  padding: 5px 10px;
+  color: var(--color-text-muted);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+}
+
+.skill-group__item::after { content: none; }
+
+.edu-item__areas li { padding: 5px 10px; }
+
+/* Process: equal card heights, titles never collide with the chevron */
+.process-steps { align-items: stretch; }
+.process-step { height: 100%; }
+.process-step__header { min-height: 3.5rem; }
+.process-step__dot { display: none; }
+.process-step__title {
+  font-size: 0.875rem;
+  hyphens: manual;
+}
+
+/* Contact: four equal cards on one grid, mono labels */
+.contact__links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  max-width: 1000px;
+  margin-inline: auto;
+}
+
+.contact-link { min-width: 0; padding: var(--space-lg) var(--space-md); border-radius: var(--radius-md); }
+
+.contact-link__label {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  letter-spacing: 0.16em;
+}
+
+.contact-link__value {
+  font-size: 0.875rem;
+  text-align: center;
+}

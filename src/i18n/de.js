@@ -47,7 +47,7 @@ export default {
 
   hero: {
     role: "Webentwickler · Fullstack Softwareentwickler",
-    tagline: "Webdevelopment · digitale Produkte",
+    tagline: "JavaScript · TypeScript · React · Node.js",
     summary:
       "Softwareentwickler mit Schwerpunkt auf Webentwicklung und durchdachter digitaler Produktumsetzung. Im Fokus steht für mich nicht nur die technische Implementierung, sondern zuerst das Verständnis für Anforderungen, Zielsetzung und Nutzungskontext. Auf dieser Basis entwickle ich – je nach Projekt mit Prototyping, Testing und passenden Prozessen – Lösungen, die klar strukturiert, wartbar und fachlich sinnvoll sind.",
   },
@@ -276,7 +276,7 @@ export default {
     label: "Kontakt",
     title: "Lassen Sie uns sprechen",
     subtitle:
-      "Offen für Festanstellungen, Freelance-Projekte und technische Gespräche.",
+      "Offen für eine Festanstellung – remote oder in Stuttgart.",
     email: "hobelsbergeralex@gmail.com",
     phone: "+49 159 01996831",
     linkedin: "linkedin.com/in/alexander-hobelsberger-16b275193",
