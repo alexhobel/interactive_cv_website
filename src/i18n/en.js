@@ -46,11 +46,7 @@ export default {
   },
 
   hero: {
-    role: 'Web Developer · Fullstack & Tracking',
-    fig1: 'Websites running my CMP in production',
-    fig2: 'Tracking projects for online shops',
-    fig3Value: '5+ yrs',
-    fig3: 'Experience in web & development',
+    role: 'Full-Stack Web Developer',
     tagline: 'Web development · digital products',
     summary:
       'Software developer focused on web development and thoughtful digital product delivery. For me, the priority is not just technical implementation, but first understanding requirements, goals, and the context of use. On that basis, I develop solutions — using prototyping, testing, and appropriate processes depending on the project — that are clearly structured, maintainable, and make sense from a domain perspective.',
@@ -275,7 +271,7 @@ export default {
     subtitle: 'Open to full-time roles, freelance projects, and technical conversations.',
     email: 'hobelsbergeralex@gmail.com',
     phone: '+49 159 01996831',
-    github: 'github.com/alexhobel',
+    linkedin: 'linkedin.com/in/alexander-hobelsberger-16b275193',
     address: 'Seyfferstr. 80, 70197 Stuttgart',
   },
 

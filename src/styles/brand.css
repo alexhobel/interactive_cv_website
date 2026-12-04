@@ -137,42 +137,6 @@
   z-index: -1;
 }
 
-/* Key figures band */
-.hero__figures {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin: 0 0 var(--space-xl);
-  padding: var(--space-lg) var(--space-lg);
-  background: var(--color-band);
-  max-width: 620px;
-}
-
-.hero__figure {
-  padding-inline: var(--space-md);
-  border-left: 1px solid var(--color-accent-line);
-}
-
-.hero__figure:first-child {
-  padding-left: 0;
-  border-left: 0;
-}
-
-.hero__figure-value {
-  font-size: clamp(1.5rem, 3vw, 2rem);
-  font-weight: 600;
-  line-height: 1.1;
-  letter-spacing: -0.01em;
-  color: var(--color-text);
-  margin-bottom: 0.35rem;
-}
-
-.hero__figure-label {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  line-height: 1.45;
-  color: var(--color-text-muted);
-}
-
 /* --- Buttons ------------------------------------------------------------- */
 .btn {
   border-radius: 2px;
@@ -246,19 +210,6 @@
   }
 }
 
-@media (max-width: 520px) {
-  .hero__figures {
-    padding: var(--space-md);
-  }
-
-  .hero__figure {
-    padding-inline: var(--space-sm);
-  }
-
-  .hero__figure-label {
-    font-size: 0.625rem;
-  }
-}
 
 @media (prefers-reduced-motion: reduce) {
   .hero__role::after {

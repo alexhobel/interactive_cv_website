@@ -46,11 +46,7 @@ export default {
   },
 
   hero: {
-    role: "Webentwickler · Fullstack & Tracking",
-    fig1: "Websites mit meiner CMP im Live-Betrieb",
-    fig2: "Tracking-Projekte für Webshops",
-    fig3Value: "5+ J.",
-    fig3: "Berufserfahrung in Web & Entwicklung",
+    role: "Fullstack-Webentwickler",
     tagline: "Webdevelopment · digitale Produkte",
     summary:
       "Softwareentwickler mit Schwerpunkt auf Webentwicklung und durchdachter digitaler Produktumsetzung. Im Fokus steht für mich nicht nur die technische Implementierung, sondern zuerst das Verständnis für Anforderungen, Zielsetzung und Nutzungskontext. Auf dieser Basis entwickle ich – je nach Projekt mit Prototyping, Testing und passenden Prozessen – Lösungen, die klar strukturiert, wartbar und fachlich sinnvoll sind.",
@@ -283,7 +279,7 @@ export default {
       "Offen für Festanstellungen, Freelance-Projekte und technische Gespräche.",
     email: "hobelsbergeralex@gmail.com",
     phone: "+49 159 01996831",
-    github: "github.com/alexhobel",
+    linkedin: "linkedin.com/in/alexander-hobelsberger-16b275193",
     address: "Seyfferstr. 80, 70197 Stuttgart",
   },
 

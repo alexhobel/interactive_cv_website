@@ -297,6 +297,7 @@ function renderContact() {
   const links = [
     { label: 'Email', value: c.email, href: `mailto:${c.email}` },
     { label: currentLocale === 'de' ? 'Telefon' : 'Phone', value: c.phone, href: `tel:${c.phone.replace(/\s/g, '')}` },
+    { label: 'LinkedIn', value: 'Alexander Hobelsberger', href: `https://www.${c.linkedin}/` },
     { label: currentLocale === 'de' ? 'Standort' : 'Location', value: c.address, href: null },
   ];
 
