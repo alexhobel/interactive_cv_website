@@ -284,3 +284,23 @@
   font-size: 0.875rem;
   text-align: center;
 }
+
+/* --- Mobile: no horizontal scrolling --------------------------------------
+   The decorative glow (.hero::before) reaches past the right edge.
+   Clip horizontally only, so the glow can still bleed upwards. */
+html,
+body {
+  overflow-x: clip;
+}
+
+.hero {
+  overflow-x: clip;
+}
+
+@supports not (overflow: clip) {
+  html,
+  body,
+  .hero {
+    overflow-x: hidden;
+  }
+}
