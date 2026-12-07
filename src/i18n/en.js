@@ -26,6 +26,7 @@ export default {
   ui: {
     skipToContent: 'Skip to content',
     downloadCv: 'Download PDF CV',
+    cvFile: './CV_Hobelsberger_EN.pdf',
     viewGithub: 'GitHub',
     getInTouch: 'Get in touch',
     scrollHint: 'Continue',

@@ -26,6 +26,7 @@ export default {
   ui: {
     skipToContent: "Zum Inhalt springen",
     downloadCv: "PDF Lebenslauf",
+    cvFile: "./CV_Hobelsberger.pdf",
     viewGithub: "GitHub",
     getInTouch: "Kontakt aufnehmen",
     scrollHint: "Weiter",

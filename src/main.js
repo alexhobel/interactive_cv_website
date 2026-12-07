@@ -59,6 +59,11 @@ function applyStaticTranslations() {
     if (value) el.setAttribute('aria-label', value);
   });
 
+  document.querySelectorAll('[data-i18n-href]').forEach((el) => {
+    const value = t(el.getAttribute('data-i18n-href'));
+    if (value) el.setAttribute('href', value);
+  });
+
   const langToggle = document.querySelector('[data-lang-toggle]');
   if (langToggle) {
     langToggle.setAttribute('aria-label', content.ui.language || 'Language');
